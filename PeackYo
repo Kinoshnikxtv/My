@@ -1436,8 +1436,12 @@ http://lobby.peaktv.name/bigteisti1/VELES_KINOSERIES/index.m3u8?token=a2lub3Nobm
 http://lobby.peaktv.name/bigteisti1/VELES_USSSR/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4321" catchup="flussonic" catchup-days="3" tvg-name="Veles Гоблин" group-title="Кинозалы | Movie theaters" tvg-logo="http://peaktv.su/img/logos/veles/VELESGOBLIN200.png",Veles Гоблин
 http://lobby.peaktv.name/bigteisti10/08946972/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
+#EXTINF:0  tvg-id="elb4321"  catchup="flussonic" catchup-days="3" tvg-name="VeleS Гоблин" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/veles/veles_goblin_new.png",VeleS Гоблин
+http://lobby.peaktv.name/bigteisti8/08936912/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4314" catchup="flussonic" catchup-days="5" tvg-name="Veles С Новым Годом!" group-title="Кинозалы | Movie theaters" tvg-logo="",Veles С Новым Годом!
 http://lobby.peaktv.name/bigteisti10/08946973/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
+#EXTINF:0  tvg-id="elb4314"  catchup="flussonic" catchup-days="3" tvg-name="VeleS С Новым годом!" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/veles/veles_newyear_normal.png",VeleS С Новым годом!
+http://lobby.peaktv.name/bigteisti1/08936906/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4778" catchup="flussonic" catchup-days="3" tvg-name="LIBERTY Азия 4K HDR" group-title="Кинозалы | Movie theaters" tvg-logo="http://peaktv.su/img/logos/liberty/LIBERTYASIA4KHDR200.png",LIBERTY Азия 4K HDR
 http://lobby.peaktv.name/bigteisti1/aa_3_865/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4777" catchup="flussonic" catchup-days="3" tvg-name="LIBERTY Боевики 4K HDR" group-title="Кинозалы | Movie theaters" tvg-logo="http://peaktv.su/img/logos/liberty/LIBERTYBOEVIKI4KHDR200.png",LIBERTY Боевики 4K HDR
@@ -4000,10 +4004,6 @@ http://lobby.peaktv.name/bigteisti9/18946921/index.m3u8?token=a2lub3NobmlreHR2fH
 http://lobby.peaktv.name/bigteisti9/ntvhit/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0  tvg-id="elb478"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Thriller" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-thriller.png",Yosso TV Thriller
 http://lobby.peaktv.name/bigteisti1/Y-THRILLER/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb4314"  catchup="flussonic" catchup-days="3" tvg-name="VeleS С Новым годом!" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/veles/veles_newyear_normal.png",VeleS С Новым годом!
-http://lobby.peaktv.name/bigteisti1/08936906/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb4321"  catchup="flussonic" catchup-days="3" tvg-name="VeleS Гоблин" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/veles/veles_goblin_new.png",VeleS Гоблин
-http://lobby.peaktv.name/bigteisti8/08936912/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0  tvg-id="elb4804"  catchup="flussonic" catchup-days="3" tvg-name="MiniJam HD" group-title="Детские | Kids" tvg-logo="https://p.rapidnas.org/img/logos/detskie/minijam.png",MiniJam HD
 http://lobby.peaktv.name/bigteisti9/18946931/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0  tvg-id="elb4805"  catchup="flussonic" catchup-days="3" tvg-name="Тарарам! HD" group-title="Детские | Kids" tvg-logo="https://p.rapidnas.org/img/logos/detskie/tararam.png",Тарарам! HD
