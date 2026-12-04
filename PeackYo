@@ -4790,6 +4790,12 @@ http://cdn.balelbrus.com/bigteisti2/vok_belarus3hd/index.m3u8?token=a2lub3Nobmlr
 #EXTINF:0 tvg-id="elb974" catchup="flussonic" catchup-days="3" tvg-name="Беларусь 4 BY" group-title="Беларусь | Belarus" tvg-logo="http://peaktv.su/img/logos/belarus/belarus4.png",Беларусь 4 BY
 #EXTGRP:Беларусь | Belarus
 http://cdn.balelbrus.com/bigteisti13/vok_belarus4_vitebsk/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
+#EXTINF:0 tvg-id="elb974" catchup="flussonic" catchup-days="3" tvg-name="Беларусь 4 BY" group-title="Беларусь | Belarus" tvg-logo="http://peaktv.su/img/logos/belarus/belarus4.png",Беларусь 4 BY
+#EXTGRP:Беларусь | Belarus
+hhttps://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
+#EXTINF:0 tvg-id="elb974" catchup="flussonic" catchup-days="3" tvg-name="Беларусь 4 BY" group-title="Беларусь | Belarus" tvg-logo="http://peaktv.su/img/logos/belarus/belarus4.png",Беларусь 4 BY
+#EXTGRP:Беларусь | Belarus
+https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
 #EXTINF:0 tvg-id="elb2588" catchup="flussonic" catchup-days="3" tvg-name="РТР-Беларусь BY" group-title="Беларусь | Belarus" tvg-logo="http://peaktv.su/img/logos/belarus/rtr-belarus.png",РТР-Беларусь BY
 #EXTGRP:Беларусь | Belarus
 http://cdn.balelbrus.com/bigteisti1/rtrbelarus/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
