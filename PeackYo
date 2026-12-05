@@ -5567,7 +5567,7 @@ http://cdn.balelbrus.com/bigteisti3/HOT_8_IL/index.m3u8?token=a2lub3NobmlreHR2fH
 #EXTINF:0 tvg-id="elb4330" tvg-name="HOT HBO IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/hot-hbo.png",HOT HBO IL
 #EXTGRP:Израиль | Israel
 http://cdn.balelbrus.com/bigteisti3/HOT_HBO_IL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0 tvg-id="elb4331" tvg-name="HOT ZONE IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/hot-zone.png",HOT ZONE IL
+#EXTINF:0 tvg-id="elb4331" tvg-name="ZONE IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/hot-zone.png",ZONE IL
 #EXTGRP:Израиль | Israel
 http://cdn.balelbrus.com/bigteisti3/HOT_ZONE_IL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4887" catchup="flussonic" catchup-days="3" tvg-name="HOT Cinema 1 HD" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/films/hot1.png",HOT Cinema 1 HD
@@ -5591,7 +5591,7 @@ http://cdn.balelbrus.com/bigteisti3/BOLLYSHOW_IL/index.m3u8?token=a2lub3NobmlreH
 #EXTINF:0 tvg-id="elb4177" tvg-name="ZOOM IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/zoom_il.png",ZOOM IL
 #EXTGRP:Израиль | Israel
 http://cdn.balelbrus.com/bigteisti3/ZOOM_IL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0 tvg-id="elb2231" tvg-name="ZONE IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/hot-zone.png",ZONE IL
+#EXTINF:0 tvg-id="elb2231" tvg-name="HOT ZONE IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/hot-zone.png",HOT ZONE IL
 #EXTGRP:Израиль | Israel
 http://cdn.balelbrus.com/bigteisti3/ZONE_HD_IL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4156" tvg-name="DRAMA IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/yes-drama.png",DRAMA IL
