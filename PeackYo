@@ -5552,7 +5552,7 @@ http://cdn.balelbrus.com/bigteisti3/YES_ACTION_IL/index.m3u8?token=a2lub3Nobmlre
 #EXTINF:0 tvg-id="elb4172" tvg-name="YES COMEDY IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/yes-tv-com.png",YES COMEDY IL
 #EXTGRP:Израиль | Israel
 http://cdn.balelbrus.com/bigteisti3/YES_COMEDY_HD_IL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0 tvg-id="elb4173" tvg-name="YES DRAMA IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/yes-tv-dr.png",YES DRAMA IL
+#EXTINF:0 tvg-id="elb4173" tvg-name="YES MOVIES DRAMA IL" group-title="Израиль | Israel" tvg-logo="http://peaktv.su/img/logos/IL/yes-tv-dr.png",YES MOVIES DRAMA IL
 #EXTGRP:Израиль | Israel
 http://cdn.balelbrus.com/bigteisti3/YES_DRAMA_IL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0 tvg-id="elb4174" tvg-name="YES Cinema IL" group-title="Израиль | Israel" tvg-logo="",YES Cinema IL
