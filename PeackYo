@@ -6254,106 +6254,106 @@ http://cdn.balelbrus.com/bigteisti2/a2lub21lbnU/index.m3u8?token=a2lub3NobmlreHR
 #EXTINF:0  tvg-id="elb4728"  catchup="flussonic" catchup-days="3" tvg-name="VHS-ка Сериал HD" group-title="Кино | Cinema" tvg-logo="https://p.rapidnas.org/img/logos/films/vhs-ka.png",VHS-ка Сериал HD
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti19/08946943/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb453"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Grand" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-grand.png",Yosso TV Grand
+#EXTINF:0  tvg-id="elb453"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Grand" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-grand.png",Yosso TV Grand
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-GRAND/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb481"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV VHS" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-vhs.png",Yosso TV VHS
+#EXTINF:0  tvg-id="elb481"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV VHS" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-vhs.png",Yosso TV VHS
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-VHS/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb462"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Kids" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-kids.png",Yosso TV Kids
+#EXTINF:0  tvg-id="elb462"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Kids" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-kids.png",Yosso TV Kids
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-KIDS/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb470"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV NEW Кино" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-newkino.png",Yosso TV NEW Кино
+#EXTINF:0  tvg-id="elb470"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV NEW Кино" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-newkino.png",Yosso TV NEW Кино
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-NEW/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb465"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Мелодрама" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-melodrama.png",Yosso TV Мелодрама
+#EXTINF:0  tvg-id="elb465"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Мелодрама" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-melodrama.png",Yosso TV Мелодрама
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-Melodrama/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb472"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Русские фильмы" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-rusfilm.png",Yosso TV Русские фильмы
+#EXTINF:0  tvg-id="elb472"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Русские фильмы" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-rusfilm.png",Yosso TV Русские фильмы
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-RUS/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb476"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Советские фильмы" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-sovfilm.png",Yosso TV Советские фильмы
+#EXTINF:0  tvg-id="elb476"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Советские фильмы" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-sovfilm.png",Yosso TV Советские фильмы
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-SSSR/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb468"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Наше Детское" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-detskoe.png",Yosso TV Наше Детское
+#EXTINF:0  tvg-id="elb468"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Наше Детское" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-detskoe.png",Yosso TV Наше Детское
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-DETSKOE/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb475"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Союзмульт" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-soyuzmult.png",Yosso TV Союзмульт
+#EXTINF:0  tvg-id="elb475"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Союзмульт" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-soyuzmult.png",Yosso TV Союзмульт
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-MULT/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb479"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Трагичное" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-tragic.png",Yosso TV Трагичное
+#EXTINF:0  tvg-id="elb479"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Трагичное" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-tragic.png",Yosso TV Трагичное
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-TRAGIC/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb482"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Забавное" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-zabavnoe.png",Yosso TV Забавное
+#EXTINF:0  tvg-id="elb482"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Забавное" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-zabavnoe.png",Yosso TV Забавное
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti8/Y-ZABAVNOE/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb458"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-best.png",Yosso TV BEST
+#EXTINF:0  tvg-id="elb458"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-best.png",Yosso TV BEST
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-BEST/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb464"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Ковбойское" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-cowboy.png",Yosso TV Ковбойское
+#EXTINF:0  tvg-id="elb464"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Ковбойское" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-cowboy.png",Yosso TV Ковбойское
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-KOWBOY/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb456"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Adrenaline" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-adrenaline.png",Yosso TV Adrenaline
+#EXTINF:0  tvg-id="elb456"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Adrenaline" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-adrenaline.png",Yosso TV Adrenaline
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-ADRENALINE/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb471"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Oblivion" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-oblivion.png",Yosso TV Oblivion
+#EXTINF:0  tvg-id="elb471"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Oblivion" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-oblivion.png",Yosso TV Oblivion
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti8/Y-OBLIVION/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb457"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Adventure" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-adventure.png",Yosso TV Adventure
+#EXTINF:0  tvg-id="elb457"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Adventure" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-adventure.png",Yosso TV Adventure
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-ADVENTURE/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb478"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Thriller" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-thriller.png",Yosso TV Thriller
+#EXTINF:0  tvg-id="elb478"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Thriller" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-thriller.png",Yosso TV Thriller
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-THRILLER/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb455"  catchup="flussonic" catchup-days="3" tvg-name="Yosso 4K" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-4k.png",Yosso 4K
+#EXTINF:0  tvg-id="elb455"  catchup="flussonic" catchup-days="3" tvg-name="Yosso 4K" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-4k.png",Yosso 4K
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-4K/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb452"  catchup="flussonic" catchup-days="3" tvg-name="C-Marvel HD" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/marvel.png",C-Marvel HD
+#EXTINF:0  tvg-id="elb452"  catchup="flussonic" catchup-days="3" tvg-name="C-Marvel HD" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/marvel.png",C-Marvel HD
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-C-MARVEL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb1099"  catchup="flussonic" catchup-days="3" tvg-name="C-Cartoon HD" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/cartoon.png",C-Cartoon HD
+#EXTINF:0  tvg-id="elb1099"  catchup="flussonic" catchup-days="3" tvg-name="C-Cartoon HD" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/cartoon.png",C-Cartoon HD
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-C-CARTOON/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb450"  catchup="flussonic" catchup-days="3" tvg-name="C-Inquest HD" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/c-inquest.png",C-Inquest HD
+#EXTINF:0  tvg-id="elb450"  catchup="flussonic" catchup-days="3" tvg-name="C-Inquest HD" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/c-inquest.png",C-Inquest HD
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/C-INQUEST1/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb447"  catchup="flussonic" catchup-days="3" tvg-name="C-Comedy HD" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/ccomedy.png",C-Comedy HD
+#EXTINF:0  tvg-id="elb447"  catchup="flussonic" catchup-days="3" tvg-name="C-Comedy HD" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/ccomedy.png",C-Comedy HD
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti8/C-IIICOMEDYIII/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb448"  catchup="flussonic" catchup-days="3" tvg-name="C-History HD" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso/c-history.png",C-History HD
+#EXTINF:0  tvg-id="elb448"  catchup="flussonic" catchup-days="3" tvg-name="C-History HD" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso/c-history.png",C-History HD
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti8/Y-C-HISTORY/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb477"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Советские фильмы 4K" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-sssr_4K.png",Yosso TV Советские фильмы 4K
+#EXTINF:0  tvg-id="elb477"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Советские фильмы 4K" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-sssr_4K.png",Yosso TV Советские фильмы 4K
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-SSSR_4K/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb459"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Disney" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-disney.png",Yosso TV Disney
+#EXTINF:0  tvg-id="elb459"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Disney" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-disney.png",Yosso TV Disney
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-DISNEY/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb469"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Netflix" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-netflix.png",Yosso TV Netflix
+#EXTINF:0  tvg-id="elb469"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Netflix" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-netflix.png",Yosso TV Netflix
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-NETFLIX/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb446"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST 60 FPS" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/best_60fps.png",Yosso TV BEST 60 FPS
+#EXTINF:0  tvg-id="elb446"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST 60 FPS" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/best_60fps.png",Yosso TV BEST 60 FPS
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-BEST_60FPS/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb461"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV 4K HDR" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yossohdr4k.png",Yosso TV 4K HDR
+#EXTINF:0  tvg-id="elb461"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV 4K HDR" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yossohdr4k.png",Yosso TV 4K HDR
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-4K_HDR/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb460"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Food" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-food.png",Yosso TV Food
+#EXTINF:0  tvg-id="elb460"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Food" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-food.png",Yosso TV Food
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-FOOD/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb473"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Science" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-science.png",Yosso TV Science
+#EXTINF:0  tvg-id="elb473"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Science" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-science.png",Yosso TV Science
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-SCIENCE/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb467"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Nature" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-nature.png",Yosso TV Nature
+#EXTINF:0  tvg-id="elb467"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Nature" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-nature.png",Yosso TV Nature
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-NATURE/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb480"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Travel" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-travel.png",Yosso TV Travel
+#EXTINF:0  tvg-id="elb480"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Travel" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/yosso-travel.png",Yosso TV Travel
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/Y-TRAVEL/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb449"  catchup="flussonic" catchup-days="3" tvg-name="C-Holiday HD" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso/c-holiday-s.png",C-Holiday HD
+#EXTINF:0  tvg-id="elb449"  catchup="flussonic" catchup-days="3" tvg-name="C-Holiday HD" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso/c-holiday-s.png",C-Holiday HD
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/08936905/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
-#EXTINF:0  tvg-id="elb445"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST 60 FPS BOX" group-title="YOSSO TV " tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/best_60fps.png",Yosso TV BEST 60 FPS BOX
+#EXTINF:0  tvg-id="elb445"  catchup="flussonic" catchup-days="3" tvg-name="Yosso TV BEST 60 FPS BOX" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/yosso_tv/best_60fps.png",Yosso TV BEST 60 FPS BOX
 #EXTGRP:YOSSO TV 
 http://cdn.balelbrus.com/bigteisti1/08936923/index.m3u8?token=a2lub3NobmlreHR2fHxNRE14TURFNU5qZz0=
 #EXTINF:0  tvg-id="elb579"  catchup="flussonic" catchup-days="3" tvg-name="CineMan" group-title="Кинозалы | Movie theaters" tvg-logo="https://p.rapidnas.org/img/logos/cineman/cineman.png",CineMan
