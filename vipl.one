@@ -644,7 +644,7 @@ http://vipl.one/high/nbc6de3mia/300.m3u8
 #EXTINF:0 tvg-id="305" tvg-logo="http://epg.cdntv.online/img/305.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", ТОЧКА.РФ
 #EXTGRP:Познавательные
 http://vipl.one/high/nbc6de3mia/305.m3u8
-#EXTINF:0 tvg-id="306" tvg-logo="http://epg.cdntv.online/img/306.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", ID Investigation Discovery
+#EXTINF:0 tvg-id="306" tvg-logo="http://epg.cdntv.online/img/306.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", Investigation Discovery
 #EXTGRP:Познавательные
 http://vipl.one/high/nbc6de3mia/306.m3u8
 #EXTINF:0 tvg-id="307" tvg-logo="http://epg.cdntv.online/img/307.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Познавательные", Nat Geo Wild
