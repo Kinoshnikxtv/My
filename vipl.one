@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="http://epg.cdntv.online/full.xml.gz" cache=6000 deinterlace=1 audio-track=ru m3uautoload=1 
+#EXTM3U url-tvg="http://epg.rapidnas.org/xmltv/epg.xml.gz" refresh="86400" x-tvg-url="http://epg.rapidnas.org/xmltv/epg.xml" cache=6000 deinterlace=1 audio-track=ru m3uautoload=1 
 #EXTINF:0 tvg-id="1" tvg-logo="http://epg.cdntv.online/img/1.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные", Первый канал
 #EXTGRP:Федеральные
 http://vipl.one/high/nbc6de3mia/1.m3u8
